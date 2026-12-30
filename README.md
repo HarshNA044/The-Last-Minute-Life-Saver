@@ -113,12 +113,3 @@ Launch the optimized application on the production server:
 ```bash
 npm run start
 ```
-
----
-
-## 🎨 Visual Identity
-
-The interface is styled using a custom-tailored **Cosmic Slate Theme**:
-*   **Backgrounds:** Deep charcoals (`#0a0a0a`, `#171717`) coupled with border definition accents (`#262626`).
-*   **Accents:** Vibrantly balanced neon warnings — safe emerald (`#10b981`), caution amber (`#f59e0b`), and critical danger red (`#ef4444`) to direct focus where it matters most.
-*   **Typography:** Elegant **Space Grotesk** display titles paired with high-readability **Inter** body text, and **JetBrains Mono** for technical stats, metrics, and telemetry logging.
